@@ -62,17 +62,17 @@ Aplikacja automatycznie generuje profesjonalne dokumenty magazynowe oraz raporty
 Poniżej przedstawiono widoki z działającej aplikacji frontendowej:
 
 <p align="center">
-  <strong>Panel główny / Zarządzanie produktami</strong><br>
+  <strong>Wyszukiwanie informacji na temat produktu poprzez tag RFID</strong><br>
   <img width="1000" alt="Widok aplikacji 1" src="https://github.com/user-attachments/assets/9d9ec8ad-b70d-476d-a926-245359106fbc" />
 </p>
 
 <p align="center">
-  <strong>Widok szczegółowy i obsługa operacji</strong><br>
+  <strong>Widok formularza dodawania towaru do systemu</strong><br>
   <img width="1000" alt="Widok aplikacji 2" src="https://github.com/user-attachments/assets/4e0f926d-34f6-4b3e-a66b-86a34d9a1911" />
 </p>
 
 <p align="center">
-  <strong>Moduł zarządzania strukturą magazynu</strong><br>
+  <strong>Widok listy przyjęć magazynowych</strong><br>
   <img width="1000" alt="Widok aplikacji 3" src="https://github.com/user-attachments/assets/8a25823c-0cff-46c3-8a4f-f8fb0c61aa03" />
 </p>
 
