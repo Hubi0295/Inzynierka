@@ -30,14 +30,52 @@ Poniższa grafika przedstawia podział logiczny komponentów, przepływ danych o
 
 ## ✨ Kluczowe funkcjonalności
 
-* 🔐 **Zarządzanie użytkownikami** – Zaawansowany model RBAC (Role-Based Access Control) z podziałem na Pracownika, Kierownika i Administratora.
-* 📦 **Gospodarka magazynowa** – Zarządzanie strukturą hal, regałów i konkretnych miejsc składowych.
-* 🏷️ **Obsługa RFID** – Szybkie wyszukiwanie i identyfikacja towarów za pomocą unikalnych tagów.
-* 📥 **Logistyka (Przyjęcia/Wydania)** – Rejestracja ruchu towarowego wraz z automatycznym generowaniem dokumentacji w formatach `.docx` oraz `.xlsx`.
-* 📉 **Inwentaryzacja** – Moduł kontroli stanów faktycznych z generowaniem raportów rozbieżności.
-* 🕵️ **Audyt i Historia** – Pełne śledzenie cyklu życia produktu od momentu przyjęcia do wydania.
+* 🔐 **Zarządzanie użytkownikami (RBAC)** – zaawansowany model kontroli dostępu z podziałem na role: Pracownik, Kierownik oraz Administrator.
+* 🏗️ **Zarządzanie topologią magazynu** – pełna konfiguracja struktury hal, regałów oraz konkretnych miejsc składowych.
+* 🏷️ **Integracja z technologią RFID** – szybka identyfikacja, wyszukiwanie oraz weryfikacja towarów przy użyciu unikalnych tagów.
+* 🚚 **Obsługa procesów logistycznych** – rejestracja przyjęć (PZ), wydań (WZ) oraz korekt stanów magazynowych.
+* 📊 **Raportowanie i Inwentaryzacja** – moduł generowania raportów stanowych i przeprowadzania kontroli zgodności (inwentaryzacja).
+* 📜 **Pełna audytowalność** – szczegółowa historia operacji dla każdego produktu, umożliwiająca śledzenie cyklu życia towaru.
 
 ---
+
+## 📄 Generowana dokumentacja
+Aplikacja automatycznie generuje profesjonalne dokumenty magazynowe oraz raporty w formatach `.docx` oraz `.xlsx`.
+
+### Przykładowy dokument przyjęcia (PZ)
+*Analogiczne dokumenty są generowane dla wydań zewnętrznych (WZ) oraz korekt.*
+
+<p align="center">
+  <img width="615" alt="Dokument Przyjęcia Magazynowego" src="https://github.com/user-attachments/assets/4809fd2a-b598-451b-8930-89d26e2c0d5f" />
+</p>
+
+### Raport stanu magazynowego (Excel)
+*Kompletne zestawienie danych gotowe do dalszej obróbki analitycznej.*
+
+<p align="center">
+  <img width="965" alt="Raport Stanu Magazynowego" src="https://github.com/user-attachments/assets/0bdf9441-634b-4430-a300-aeb57821d488" />
+</p>
+
+---
+
+## 🖼️ Interfejs użytkownika
+Poniżej przedstawiono widoki z działającej aplikacji frontendowej:
+
+<p align="center">
+  <strong>Panel główny / Zarządzanie produktami</strong><br>
+  <img width="1000" alt="Widok aplikacji 1" src="https://github.com/user-attachments/assets/9d9ec8ad-b70d-476d-a926-245359106fbc" />
+</p>
+
+<p align="center">
+  <strong>Widok szczegółowy i obsługa operacji</strong><br>
+  <img width="1000" alt="Widok aplikacji 2" src="https://github.com/user-attachments/assets/4e0f926d-34f6-4b3e-a66b-86a34d9a1911" />
+</p>
+
+<p align="center">
+  <strong>Moduł zarządzania strukturą magazynu</strong><br>
+  <img width="1000" alt="Widok aplikacji 3" src="https://github.com/user-attachments/assets/8a25823c-0cff-46c3-8a4f-f8fb0c61aa03" />
+</p>
+
 
 ## 🛠️ Stos technologiczny i zależności
 
